@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand-blue: #0055ff;
+  --color-electric-blue: #0055ff;
+  --color-glow-blue: #0088ff;
+  --color-dark-bg: #050505;
+  --color-dark-card: #0a0a0a;
+  --color-dark-border: #1f1f23;
+}
+
+/* Custom glow effects and styles matching Sophisticated Dark */
+.glow-text {
+  text-shadow: 0 0 20px rgba(0, 85, 255, 0.4);
+}
+
+.glow-border {
+  box-shadow: 0 0 15px rgba(0, 85, 255, 0.1);
+}
+
+.glow-button {
+  box-shadow: 0 0 12px rgba(0, 85, 255, 0.35);
+}
+
+.glow-blue-lg {
+  box-shadow: 0 0 40px rgba(0, 85, 255, 0.2);
+}
+
+.radial-bg {
+  background: radial-gradient(circle at 50% 50%, rgba(0, 85, 255, 0.08) 0%, transparent 65%);
+}
+
+.radial-corner-left {
+  background: radial-gradient(circle at 10% 20%, rgba(0, 85, 255, 0.05) 0%, transparent 50%);
+}
+
+.radial-corner-right {
+  background: radial-gradient(circle at 90% 80%, rgba(0, 85, 255, 0.05) 0%, transparent 50%);
+}
+
+.dark-grid-bg {
+  background-size: 50px 50px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  background-color: #050505;
+  color: #eeeeee;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* For beautiful custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #0a0a0a;
+  border-radius: 3px;
+  border: 1px solid #1f1f23;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0055ff;
+}

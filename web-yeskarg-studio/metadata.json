@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Yeskarg Studio",
+  "description": "Agencia digital premium de diseño web, desarrollo de tiendas online y edición profesional de contenido audiovisual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
